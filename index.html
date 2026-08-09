@@ -1,5 +1,13 @@
 <script>
 function login(){
-    window.location.href="dashboard.html";
+    const id = document.getElementById("employeeId").value;
+    const password = document.getElementById("password").value;
+
+    if(id === "KUMAR001" && password === "Safety@123"){
+        alert("Login Successful");
+        window.location.href = "dashboard.html";
+    } else {
+        alert("Invalid Employee ID or Password");
+    }
 }
 </script>
